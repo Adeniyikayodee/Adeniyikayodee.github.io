@@ -3,7 +3,6 @@
 > PhD researcher at Imperial College London working on uncertainty quantification for AI and sensing systems. Based in London, United Kingdom.
 
 Website: https://adeniyikayodee.github.io/
-Email: k.adeniyi26@imperial.ac.uk
 GitHub: https://github.com/Adeniyikayodee
 Hugging Face: https://huggingface.co/mkbadeniyi
 LinkedIn: https://www.linkedin.com/in/kadeniyi

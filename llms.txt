@@ -4,8 +4,6 @@
 
 Kayode is a member of the Schmidt Sciences Virtual Institute for Earth's Water (VIEW) at Imperial College London, supervised by Professor Wouter Buytaert, with fieldwork in Ghana. He holds an MSc with Distinction from the London School of Economics (Chevening Scholar) and a BSc from the University of Ilorin, Nigeria. He has worked as an AI Research Engineer at the London School of Economics, an AI Policy Analyst at the United Nations Development Programme, Head of Research and Innovation at the Geohazards Risk Mapping Initiative, and a Software Engineer at Flutterwave.
 
-Contact: k.adeniyi26@imperial.ac.uk
-
 ## Profile
 
 - [Website](https://adeniyikayodee.github.io/): Research, projects, education, scholarships and writing
