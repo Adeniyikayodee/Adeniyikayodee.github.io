@@ -1,6 +1,6 @@
 # Kayode Adeniyi
 
-> PhD researcher at Imperial College London working on uncertainty quantification for AI and sensing systems. Based in London, United Kingdom.
+> AI Research Engineer and PhD researcher at Imperial College London working on uncertainty quantification for AI and sensing systems. Based in London, United Kingdom.
 
 Website: https://adeniyikayodee.github.io/
 GitHub: https://github.com/Adeniyikayodee

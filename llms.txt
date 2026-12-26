@@ -1,6 +1,6 @@
 # Kayode Adeniyi
 
-> Kayode Adeniyi is a PhD researcher at Imperial College London working on uncertainty quantification for AI and sensing systems: how far a measurement or a model's answer can be trusted, and what that trust is worth to a decision. His work spans flood mapping and forecasting in data-scarce regions, AI for Yoruba, Hausa and Igbo, reliable data for AI agents, and AI policy.
+> Kayode Adeniyi is an AI Research Engineer and PhD researcher at Imperial College London working on uncertainty quantification for AI and sensing systems: how far a measurement or a model's answer can be trusted, and what that trust is worth to a decision. His work spans flood mapping and forecasting in data-scarce regions, AI for Yoruba, Hausa and Igbo, reliable data for AI agents, and AI policy.
 
 Kayode is a member of the Schmidt Sciences Virtual Institute for Earth's Water (VIEW) at Imperial College London, supervised by Professor Wouter Buytaert, with fieldwork in Ghana. He holds an MSc with Distinction from the London School of Economics (Chevening Scholar) and a BSc from the University of Ilorin, Nigeria. He has worked as an AI Research Engineer at the London School of Economics, an AI Policy Analyst at the United Nations Development Programme, Head of Research and Innovation at the Geohazards Risk Mapping Initiative, and a Software Engineer at Flutterwave.
 
