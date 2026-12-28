@@ -1,6 +1,6 @@
 # Kayode Adeniyi
 
-> AI Research Engineer and PhD researcher at Imperial College London working on uncertainty quantification for AI and sensing systems. Based in London, United Kingdom.
+> AI Research Engineer and PhD researcher at Imperial College London working on AI for low-resource settings, including how community flood monitoring networks are kept running. Based in London, United Kingdom.
 
 Website: https://adeniyikayodee.github.io/
 GitHub: https://github.com/Adeniyikayodee
@@ -11,7 +11,7 @@ freeCodeCamp: https://www.freecodecamp.org/news/author/mkbadeniyi
 
 ## Research
 
-Kayode's research asks how far a measurement can be trusted, and what that trust is worth to a decision. He studies uncertainty quantification for AI and for low-cost sensing, with a focus on places where data is scarce.
+Kayode's research asks how to build AI and monitoring systems that communities can rely on for years. His PhD is centred on citizen science, sensors and tiny AI (TinyML), including what it takes to keep monitoring networks running. He also works on tiny models that serve people where they are, and on how far a measurement or a model's answer can be trusted when it informs a decision.
 
 He is a PhD researcher in the Department of Civil and Environmental Engineering at Imperial College London (2026 to present), supervised by Professor Wouter Buytaert. He works in the Schmidt Sciences Virtual Institute for Earth's Water (VIEW) on the project "Unlocking Local Knowledge Production for Global Water Reanalysis", co-led by Imperial and the International Water Management Institute (IWMI), with field sites in Ghana, Ethiopia, Ecuador, India, Laos and Peru. The work combines community-measured rainfall, river levels, flow and groundwater with historical records and models.
 
@@ -31,9 +31,8 @@ He is a PhD researcher in the Department of Civil and Environmental Engineering 
 - AI Product Manager Consultant, Whiteshield (2026).
 - AI Policy Analyst, United Nations Development Programme (2025): AI readiness and digital public infrastructure assessments across Africa and Latin America.
 - Head of Research and Innovation, Geohazards Risk Mapping Initiative (2024 to 2026): flood-risk mapping across 25 communities in Nigeria; led a team of 50+ researchers and engineers.
-- Software Engineering Lead Consultant, Leapstart Lab (2023 to 2024).
 - Software Engineer, Flutterwave (2022 to 2023).
-- Geospatial Software Engineer, Lorex Geospatial and Sambus Geospatial (2019 to 2022).
+- Geospatial Software Engineer, Lorex Geospatial and Sambus Geospatial: used computer vision for imagery analysis.
 
 ## Education
 
@@ -41,22 +40,26 @@ He is a PhD researcher in the Department of Civil and Environmental Engineering 
 - MSc Management of Information Systems and Digital Innovation, London School of Economics, Distinction (2024 to 2025).
 - Summer School, Sustainability and Critical Minerals, University of Oxford (2025).
 - Summer School, Environment and Human Health and GIS, Harbin Institute of Technology, China (2021).
-- BSc Geography and Environmental Management, University of Ilorin, Nigeria (2015 to 2019). Vice Chancellor's Award, Best Graduating Student in Geography.
+- BSc Geography and Environmental Management, University of Ilorin, Nigeria. Vice Chancellor's Award, Best Graduating Student in Geography.
 - Christ's School, Ado Ekiti, Nigeria.
 
 ## Scholarships and awards
 
+- Shawki Saad PhD Scholarship, funding doctoral research at Imperial College London (2026).
 - Schmidt Sciences, PhD research in the Virtual Institute for Earth's Water (2026).
-- UKRI NERC TREES Doctoral Landscape Award (2026).
-- Bloomberg Philanthropies PhD Studentship in Cities, LSE (2026).
+- PhD award offers: UKRI NERC TREES Doctoral Landscape Award, and Bloomberg Philanthropies PhD Studentship in Cities at LSE (2026).
 - Chevening Scholarship (2024).
 - Winner, Luminance Legal-Grade AI Challenge, Cambridge Judge Business School (2025).
 - Winner, LSE Phelan US Centre Essay Competition on Artificial Intelligence (2025).
+- Dean and Vetter's Fellowship, Kenan-Flagler Business School, University of North Carolina at Chapel Hill (2023).
+- freeCodeCamp Top Contributor (2022 and 2025).
 - University of Ilorin Scholarship; Ekiti State Government Scholarship; Samuel Bandele Falegan Scholarship.
 
 ## Writing and talks
 
 - About 76 technical articles for LogRocket and further articles for freeCodeCamp.
-- Essays on AI policy for LSE blogs (2024 to 2025).
+- Lead author, Flood-Tolerant Rice Seed Deployment and Satellite-Based Flood Risk Assessment for Floodplain Rice Farmers, PreventionWeb (2026).
+- Co-author, Futures Forum 2025: Taking the Lead on Africa's Development, LSE (2025).
+- Six essays on AI policy and flooding for LSE blogs (2024 to 2025).
 - Speaker, "Mapping Floods Where There Is No Ground Truth", London Geo Meetup, Birkbeck, University of London (August 2026).
 - Invited presentation on responsible, auditable AI in public services, British-American Parliamentary Group, Palace of Westminster (April 2025).
