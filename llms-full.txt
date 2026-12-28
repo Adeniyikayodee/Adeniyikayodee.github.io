@@ -11,9 +11,9 @@ freeCodeCamp: https://www.freecodecamp.org/news/author/mkbadeniyi
 
 ## Research
 
-Kayode's research asks how to build AI and monitoring systems that communities can rely on for years. His PhD is centred on citizen science, sensors and tiny AI (TinyML), including what it takes to keep monitoring networks running. He also works on tiny models that serve people where they are, and on how far a measurement or a model's answer can be trusted when it informs a decision.
+Kayode's research asks how to build AI and monitoring systems that communities can use for years. His PhD is centred on citizen science, sensors and tiny AI (TinyML), including what it takes to keep monitoring networks running. He also works on tiny models that serve people where they are, and on how far a measurement or a model's answer can be trusted when it informs a decision.
 
-He is a PhD researcher in the Department of Civil and Environmental Engineering at Imperial College London (2026 to present), supervised by Professor Wouter Buytaert. He works in the Schmidt Sciences Virtual Institute for Earth's Water (VIEW) on the project "Unlocking Local Knowledge Production for Global Water Reanalysis", co-led by Imperial and the International Water Management Institute (IWMI), with field sites in Ghana, Ethiopia, Ecuador, India, Laos and Peru. The work combines community-measured rainfall, river levels, flow and groundwater with historical records and models.
+He is a PhD researcher at Imperial College London (2026 to present), supervised by Professor Wouter Buytaert. He works in the Schmidt Sciences Virtual Institute for Earth's Water (VIEW) on the project "Unlocking Local Knowledge Production for Global Water Reanalysis", co-led by Imperial and the International Water Management Institute (IWMI), with field sites in Ghana, Ethiopia, Ecuador, India, Laos and Peru. The work combines community-measured rainfall, river levels, flow and groundwater with historical records and models.
 
 ## Projects
 
@@ -22,7 +22,7 @@ He is a PhD researcher in the Department of Civil and Environmental Engineering 
 - WazoCore (2026): adds 15,000 Yoruba, Hausa and Igbo tokens to N-ATLaS, Nigeria's open language model, giving 1.55 to 1.64 times faster generation in llama.cpp.
 - gagelink and quantity-guard (2026): an MCP server giving AI agents river level, streamflow, flood forecasts and basins from USGS, NOAA, Hub'Eau, the UK Environment Agency and SWOT, with units, vertical datum and quality attached. In 4,288 runs across eleven models, unguarded agents passed ft3/s as m3/s, a 35.3 times error.
 - Removing Data Leakage Does Not Fix Benchmarks (2026): manuscript and code showing that when shortcut pathways are redundant, removing one identified leak leaves the metric unchanged. Introduces provclose, a diagnostic package tested across twelve river basins.
-- Riverlabs firmware (2026): contributions to Imperial's open-source firmware for low-cost river-level loggers.
+- Riverlabs firmware (2026): contributions to Imperial's open-source firmware for affordable river-level loggers.
 - Katcha Ward flood study (2026): a six-year Sentinel-1 flood record for 8,891 ha of rice farmland on the River Niger floodplain, identifying 4,109 ha at highest hazard and guiding distribution of flood-tolerant FARO 67 rice seed.
 
 ## Experience
@@ -36,7 +36,7 @@ He is a PhD researcher in the Department of Civil and Environmental Engineering 
 
 ## Education
 
-- PhD, Civil and Environmental Engineering, Imperial College London (2026 to present).
+- PhD, Engineering, Imperial College London (2026 to present).
 - MSc Management of Information Systems and Digital Innovation, London School of Economics, Distinction (2024 to 2025).
 - Summer School, Sustainability and Critical Minerals, University of Oxford (2025).
 - Summer School, Environment and Human Health and GIS, Harbin Institute of Technology, China (2021).
