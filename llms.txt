@@ -18,7 +18,7 @@ Kayode is a member of the Schmidt Sciences Virtual Institute for Earth's Water (
 - [Community-sensed flood warning](https://github.com/Adeniyikayodee/Reliability-Caps): Flood warnings for dense settlements from foundation-model embeddings and residents' reports
 - [WazoCore](https://github.com/Adeniyikayodee/WazoCore): Vocabulary expansion of N-ATLaS for faster Yoruba, Hausa and Igbo generation
 - [gagelink](https://github.com/Adeniyikayodee/gagelink): MCP server giving AI agents river and flood data with units and datums attached
-- [Katcha Ward flood study](https://www.preventionweb.net/publication/documents-and-publications/flood-tolerant-rice-seed-deployment-and-satellite-based): Satellite flood risk assessment for rice farmers, Niger State
+- [Katcha Ward flood study](https://www.preventionweb.net/resource/case-study/flood-tolerant-rice-seed-deployment-and-satellite-based-flood-risk-assessment): Satellite flood risk assessment for rice farmers, Niger State
 
 ## Writing
 
